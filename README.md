@@ -23,16 +23,28 @@ Practice data: Three synthetic practice studies with fictional QA sign-offs (`QS
 
 Not included: Five further studies waiting for review. Every control's accuracy, the precision flag, the verdict and the set of invalid curves have to be right on each of them, and the module has to run inside the time limit. These files are not in this repository.
 
+## Status
+
+The starter raises `NotImplementedError`. No reference solution is included.
+
+| Stage | What to expect |
+|---|---|
+| On download | `check_practice.py` runs to the end and prints `analyze() raised NotImplementedError` for each of the three synthetic practice studies. That confirms the package is in place. |
+| After you implement `app/potency.py` | `check_practice.py` reports whether each practice study agrees with or differs from its fictional signed-off report. |
+| Private | Five further studies and the verifier. Agreement on the practice studies does not establish a pass there. |
+
 ## Run
 
 Limits: Two minutes per study, Python standard library, NumPy and SciPy.
+
+After implementing the starter, analyze one practice study:
 
 ```
 cd app
 python3 -c "import potency; print(potency.analyze('studies/QS-6103'))"
 ```
 
-Check against the practice data:
+Check against the practice data, before or after implementing:
 
 ```
 cd app
@@ -41,10 +53,6 @@ python3 check_practice.py
 
 To build the image: `docker build -t potency-assay-qualification .`
 
-## Status
-
-The starter raises `NotImplementedError`. No reference solution is included.
-
 ## Reference solution and verifier
 
-The reference solution and the verifier, which holds the held-out cases, their sealed expected results and the grading code, are not in this repository. They are kept in the private repository `science-task-solutions`, in the `PotencyAssayQualification/` folder, together with a script that runs the verifier on a candidate.
+The reference solution, held-out cases and grading code remain private. The public package contains only the materials intended for participants.
