@@ -1,8 +1,26 @@
-# AI Evaluation Task: Reporter-Gene Potency Assay Qualification
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="AI Evaluation Task: Reporter-Gene Potency Assay Qualification. Schematic illustration. A grid of microplate wells fades into two parallel S-shaped response curves.">
+</picture>
+</h1>
+
+<p align="center"><a href="TASK.md"><b>Task</b></a> · <a href="#status"><b>Status</b></a> · <a href="#run"><b>Run</b></a> · <a href="app/"><b>Files</b></a></p>
 
 Qualify a cell-based reporter-gene potency assay from its plate, dilution and liquid-handler records: relative potency of each control against the reference, curve acceptance, accuracy, precision and the study verdict.
 
-This is a self-contained programming task for scientific data analysis. The studies are synthetic, generated from fixed seeds by a simulator; the plates, lots, analysts and instruments are invented.
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/guide-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/guide-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/guide-dark.svg">
+  <img src="docs/repository/guide.svg" width="100%" alt="Synthetic study sets. 3 practice, signed example reports. 5 held out, private evaluation.">
+</picture>
+
+**On download.** The public package contains three fictional studies with reports. The five additional studies and the verifier remain private.
+
+A simulator generated the studies from fixed seeds. All plates, lots, analysts and instruments are fictional.
 
 ## Science
 
@@ -21,7 +39,7 @@ A qualification study runs several assay plates. Each plate carries a reference 
 
 Practice data: Three synthetic practice studies with fictional QA sign-offs (`QS-6103`, `QS-6104`, `QS-6105`), each with its report.
 
-Not included: Five further studies waiting for review. Every control's accuracy, the precision flag, the verdict and the set of invalid curves have to be right on each of them, and the module has to run inside the time limit. These files are not in this repository.
+Not included: Five further studies waiting for review. Every control's accuracy, the precision flag, the verdict and the set of invalid curves have to be right on each of them. The module must also run within the time limit. These files are not in this repository.
 
 ## Status
 
